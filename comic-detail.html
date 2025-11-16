@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comic Details - ComicVerse Hub</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="detail-styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1>COMICVERSE</h1>
+                <span class="logo-tagline">HUB</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="browse.html">Browse Comics</a></li>
+                <li><a href="cart.html">Cart <span class="cart-count">0</span></a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Comic Detail Section -->
+    <section class="detail-section">
+        <div class="container">
+            <a href="browse.html" class="back-link">← Back to Browse</a>
+            
+            <div class="detail-content" id="detail-content">
+                <!-- Content will be dynamically loaded -->
+                <div class="loading">Loading comic details...</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Related Comics -->
+    <section class="related-section">
+        <div class="container">
+            <h2>More from this Publisher</h2>
+            <div class="comic-grid" id="related-comics"></div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>COMICVERSE HUB</h3>
+                    <p>Your ultimate destination for digital comics. Discover, collect, and enjoy the best stories from across the multiverse.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="browse.html">Browse Comics</a></li>
+                        <li><a href="cart.html">Shopping Cart</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="browse.html?genre=superhero">Superhero</a></li>
+                        <li><a href="browse.html?genre=scifi">Sci-Fi</a></li>
+                        <li><a href="browse.html?genre=fantasy">Fantasy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Twitter</a>
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">Facebook</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 ComicVerse Hub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <span id="toast-message">Added to cart!</span>
+    </div>
+
+    <script src="comics-data.js"></script>
+    <script src="detail.js"></script>
+</body>
+</html>

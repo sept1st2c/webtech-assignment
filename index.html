@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ComicVerse Hub - Your Ultimate Comic Destination</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1>COMICVERSE</h1>
+                <span class="logo-tagline">HUB</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="browse.html">Browse Comics</a></li>
+                <li><a href="cart.html">Cart <span class="cart-count">0</span></a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Carousel -->
+    <section class="hero-carousel">
+        <div class="carousel-container">
+            <div class="carousel-slide active">
+                <div class="slide-content">
+                    <div class="slide-text">
+                        <span class="slide-badge">NEW RELEASE</span>
+                        <h2>Stellar Guardians: Dawn of Heroes</h2>
+                        <p>The universe's mightiest heroes unite to face an unprecedented cosmic threat. An epic saga begins.</p>
+                        <a href="comic-detail.html?id=001" class="btn-primary">Read Now</a>
+                    </div>
+                    <div class="slide-image">
+                        <div class="comic-cover" style="background: url('https://images.unsplash.com/photo-1612036782180-6f0b6cd846fe?w=400&h=600&fit=crop') center/cover, linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-slide">
+                <div class="slide-content">
+                    <div class="slide-text">
+                        <span class="slide-badge">BESTSELLER</span>
+                        <h2>Shadow Knight: Vengeance Rising</h2>
+                        <p>Darkness falls upon Metro City as the Shadow Knight emerges from the shadows to deliver justice.</p>
+                        <a href="comic-detail.html?id=002" class="btn-primary">Read Now</a>
+                    </div>
+                    <div class="slide-image">
+                        <div class="comic-cover" style="background: url('https://images.unsplash.com/photo-1635805737707-575885ab0b5d?w=400&h=600&fit=crop') center/cover, linear-gradient(135deg, #1a1a1a 0%, #434343 100%);">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-slide">
+                <div class="slide-content">
+                    <div class="slide-text">
+                        <span class="slide-badge">FAN FAVORITE</span>
+                        <h2>Quantum Tales: Time Paradox</h2>
+                        <p>A thrilling journey through time and space where every decision reshapes reality itself.</p>
+                        <a href="comic-detail.html?id=003" class="btn-primary">Read Now</a>
+                    </div>
+                    <div class="slide-image">
+                        <div class="comic-cover" style="background: url('https://images.unsplash.com/photo-1541701494587-cb58502866ab?w=400&h=600&fit=crop') center/cover, linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-btn prev">&#10094;</button>
+        <button class="carousel-btn next">&#10095;</button>
+        <div class="carousel-dots"></div>
+    </section>
+
+    <!-- New Releases -->
+    <section class="content-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>New Releases</h2>
+                <a href="browse.html" class="view-all">View All →</a>
+            </div>
+            <div class="comic-grid" id="new-releases"></div>
+        </div>
+    </section>
+
+    <!-- Popular Series -->
+    <section class="content-section dark-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Popular Series</h2>
+                <a href="browse.html" class="view-all">View All →</a>
+            </div>
+            <div class="comic-grid" id="popular-series"></div>
+        </div>
+    </section>
+
+    <!-- Publisher Spotlights -->
+    <section class="content-section">
+        <div class="container">
+            <h2 class="section-title">Publisher Spotlights</h2>
+            <div class="publisher-grid">
+                <div class="publisher-card">
+                    <div class="publisher-logo">APEX COMICS</div>
+                    <p>Home of the greatest superheroes</p>
+                    <a href="browse.html?publisher=apex" class="btn-secondary">Explore</a>
+                </div>
+                <div class="publisher-card">
+                    <div class="publisher-logo">TITAN PRESS</div>
+                    <p>Legendary stories, epic adventures</p>
+                    <a href="browse.html?publisher=titan" class="btn-secondary">Explore</a>
+                </div>
+                <div class="publisher-card">
+                    <div class="publisher-logo">NOVA EDITIONS</div>
+                    <p>Independent voices, bold narratives</p>
+                    <a href="browse.html?publisher=nova" class="btn-secondary">Explore</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>COMICVERSE HUB</h3>
+                    <p>Your ultimate destination for digital comics. Discover, collect, and enjoy the best stories from across the multiverse.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="browse.html">Browse Comics</a></li>
+                        <li><a href="cart.html">Shopping Cart</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="browse.html?genre=superhero">Superhero</a></li>
+                        <li><a href="browse.html?genre=scifi">Sci-Fi</a></li>
+                        <li><a href="browse.html?genre=fantasy">Fantasy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Twitter</a>
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">Facebook</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 ComicVerse Hub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="comics-data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
